@@ -1,0 +1,63 @@
+##gff-version 3
+#!gff-spec-version 1.21
+#!processor NCBI annotwriter
+##sequence-region OP603961.1 1 29721
+##species https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2697049
+OP603961.1	Genbank	region	1	29721	.	+	.	ID=OP603961.1:1..29721;Dbxref=taxon:2697049;collection-date=2022-04;country=USA;gb-acronym=SARS-CoV-2;gbkey=Src;isolate=SARS-CoV-2/human/USA/COR-22-063113/2022;mol_type=genomic RNA;nat-host=Homo sapiens
+OP603961.1	Genbank	gene	212	21492	.	+	.	ID=gene-ORF1ab;Name=ORF1ab;gbkey=Gene;gene=ORF1ab;gene_biotype=protein_coding
+OP603961.1	Genbank	CDS	212	13405	.	+	0	ID=cds-UXY08552.1;Parent=gene-ORF1ab;Dbxref=NCBI_GP:UXY08552.1;Name=UXY08552.1;exception=ribosomal slippage;gbkey=CDS;gene=ORF1ab;product=ORF1ab polyprotein;protein_id=UXY08552.1
+OP603961.1	Genbank	CDS	13405	21492	.	+	0	ID=cds-UXY08552.1;Parent=gene-ORF1ab;Dbxref=NCBI_GP:UXY08552.1;Name=UXY08552.1;exception=ribosomal slippage;gbkey=CDS;gene=ORF1ab;product=ORF1ab polyprotein;protein_id=UXY08552.1
+OP603961.1	Genbank	mature_protein_region_of_CDS	212	751	.	+	.	ID=id-UXY08552.1:1..180;Parent=cds-UXY08552.1;gbkey=Prot;product=leader protein
+OP603961.1	Genbank	mature_protein_region_of_CDS	752	2665	.	+	.	ID=id-UXY08552.1:181..818;Parent=cds-UXY08552.1;gbkey=Prot;product=nsp2
+OP603961.1	Genbank	mature_protein_region_of_CDS	2666	8500	.	+	.	ID=id-UXY08552.1:819..2763;Parent=cds-UXY08552.1;gbkey=Prot;product=nsp3
+OP603961.1	Genbank	mature_protein_region_of_CDS	8501	10000	.	+	.	ID=id-UXY08552.1:2764..3263;Parent=cds-UXY08552.1;gbkey=Prot;product=nsp4
+OP603961.1	Genbank	mature_protein_region_of_CDS	10001	10918	.	+	.	ID=id-UXY08552.1:3264..3569;Parent=cds-UXY08552.1;gbkey=Prot;product=3C-like proteinase
+OP603961.1	Genbank	mature_protein_region_of_CDS	10919	11779	.	+	.	ID=id-UXY08552.1:3570..3856;Parent=cds-UXY08552.1;gbkey=Prot;product=nsp6
+OP603961.1	Genbank	mature_protein_region_of_CDS	11780	12028	.	+	.	ID=id-UXY08552.1:3857..3939;Parent=cds-UXY08552.1;gbkey=Prot;product=nsp7
+OP603961.1	Genbank	mature_protein_region_of_CDS	12029	12622	.	+	.	ID=id-UXY08552.1:3940..4137;Parent=cds-UXY08552.1;gbkey=Prot;product=nsp8
+OP603961.1	Genbank	mature_protein_region_of_CDS	12623	12961	.	+	.	ID=id-UXY08552.1:4138..4250;Parent=cds-UXY08552.1;gbkey=Prot;product=nsp9
+OP603961.1	Genbank	mature_protein_region_of_CDS	12962	13378	.	+	.	ID=id-UXY08552.1:4251..4389;Parent=cds-UXY08552.1;gbkey=Prot;product=nsp10
+OP603961.1	Genbank	mature_protein_region_of_CDS	13379	13405	.	+	.	ID=id-UXY08552.1:4390..5321;Parent=cds-UXY08552.1;gbkey=Prot;product=RNA-dependent RNA polymerase
+OP603961.1	Genbank	mature_protein_region_of_CDS	13405	16173	.	+	.	ID=id-UXY08552.1:4390..5321;Parent=cds-UXY08552.1;gbkey=Prot;product=RNA-dependent RNA polymerase
+OP603961.1	Genbank	mature_protein_region_of_CDS	16174	17976	.	+	.	ID=id-UXY08552.1:5322..5922;Parent=cds-UXY08552.1;gbkey=Prot;product=helicase
+OP603961.1	Genbank	mature_protein_region_of_CDS	17977	19557	.	+	.	ID=id-UXY08552.1:5923..6449;Parent=cds-UXY08552.1;gbkey=Prot;product=3'-to-5' exonuclease
+OP603961.1	Genbank	mature_protein_region_of_CDS	19558	20595	.	+	.	ID=id-UXY08552.1:6450..6795;Parent=cds-UXY08552.1;gbkey=Prot;product=endoRNAse
+OP603961.1	Genbank	mature_protein_region_of_CDS	20596	21489	.	+	.	ID=id-UXY08552.1:6796..7093;Parent=cds-UXY08552.1;gbkey=Prot;product=2'-O-ribose methyltransferase
+OP603961.1	Genbank	CDS	212	13420	.	+	0	ID=cds-UXY08553.1;Parent=gene-ORF1ab;Dbxref=NCBI_GP:UXY08553.1;Name=UXY08553.1;gbkey=CDS;gene=ORF1ab;product=ORF1a polyprotein;protein_id=UXY08553.1
+OP603961.1	Genbank	mature_protein_region_of_CDS	212	751	.	+	.	ID=id-UXY08553.1:1..180;Parent=cds-UXY08553.1;gbkey=Prot;product=leader protein
+OP603961.1	Genbank	mature_protein_region_of_CDS	752	2665	.	+	.	ID=id-UXY08553.1:181..818;Parent=cds-UXY08553.1;gbkey=Prot;product=nsp2
+OP603961.1	Genbank	mature_protein_region_of_CDS	2666	8500	.	+	.	ID=id-UXY08553.1:819..2763;Parent=cds-UXY08553.1;gbkey=Prot;product=nsp3
+OP603961.1	Genbank	mature_protein_region_of_CDS	8501	10000	.	+	.	ID=id-UXY08553.1:2764..3263;Parent=cds-UXY08553.1;gbkey=Prot;product=nsp4
+OP603961.1	Genbank	mature_protein_region_of_CDS	10001	10918	.	+	.	ID=id-UXY08553.1:3264..3569;Parent=cds-UXY08553.1;gbkey=Prot;product=3C-like proteinase
+OP603961.1	Genbank	mature_protein_region_of_CDS	10919	11779	.	+	.	ID=id-UXY08553.1:3570..3856;Parent=cds-UXY08553.1;gbkey=Prot;product=nsp6
+OP603961.1	Genbank	mature_protein_region_of_CDS	11780	12028	.	+	.	ID=id-UXY08553.1:3857..3939;Parent=cds-UXY08553.1;gbkey=Prot;product=nsp7
+OP603961.1	Genbank	mature_protein_region_of_CDS	12029	12622	.	+	.	ID=id-UXY08553.1:3940..4137;Parent=cds-UXY08553.1;gbkey=Prot;product=nsp8
+OP603961.1	Genbank	mature_protein_region_of_CDS	12623	12961	.	+	.	ID=id-UXY08553.1:4138..4250;Parent=cds-UXY08553.1;gbkey=Prot;product=nsp9
+OP603961.1	Genbank	mature_protein_region_of_CDS	12962	13378	.	+	.	ID=id-UXY08553.1:4251..4389;Parent=cds-UXY08553.1;gbkey=Prot;product=nsp10
+OP603961.1	Genbank	mature_protein_region_of_CDS	13379	13417	.	+	.	ID=id-UXY08553.1:4390..4402;Parent=cds-UXY08553.1;gbkey=Prot;product=nsp11
+OP603961.1	Genbank	stem_loop	13413	13440	.	+	.	ID=id-ORF1ab;Note=Coronavirus frameshifting stimulation element stem-loop 1;gbkey=stem_loop;gene=ORF1ab
+OP603961.1	Genbank	stem_loop	13425	13479	.	+	.	ID=id-ORF1ab-2;Note=Coronavirus frameshifting stimulation element stem-loop 2;gbkey=stem_loop;gene=ORF1ab
+OP603961.1	Genbank	gene	21500	25306	.	+	.	ID=gene-S;Name=S;gbkey=Gene;gene=S;gene_biotype=protein_coding
+OP603961.1	Genbank	CDS	21500	25306	.	+	0	ID=cds-UXY08554.1;Parent=gene-S;Dbxref=NCBI_GP:UXY08554.1;Name=UXY08554.1;gbkey=CDS;gene=S;product=surface glycoprotein;protein_id=UXY08554.1
+OP603961.1	Genbank	gene	25315	26142	.	+	.	ID=gene-ORF3a;Name=ORF3a;gbkey=Gene;gene=ORF3a;gene_biotype=protein_coding
+OP603961.1	Genbank	CDS	25315	26142	.	+	0	ID=cds-UXY08555.1;Parent=gene-ORF3a;Dbxref=NCBI_GP:UXY08555.1;Name=UXY08555.1;gbkey=CDS;gene=ORF3a;product=ORF3a protein;protein_id=UXY08555.1
+OP603961.1	Genbank	gene	26167	26394	.	+	.	ID=gene-E;Name=E;gbkey=Gene;gene=E;gene_biotype=protein_coding
+OP603961.1	Genbank	CDS	26167	26394	.	+	0	ID=cds-UXY08556.1;Parent=gene-E;Dbxref=NCBI_GP:UXY08556.1;Name=UXY08556.1;gbkey=CDS;gene=E;product=envelope protein;protein_id=UXY08556.1
+OP603961.1	Genbank	gene	26445	27113	.	+	.	ID=gene-M;Name=M;gbkey=Gene;gene=M;gene_biotype=protein_coding
+OP603961.1	Genbank	CDS	26445	27113	.	+	0	ID=cds-UXY08557.1;Parent=gene-M;Dbxref=NCBI_GP:UXY08557.1;Name=UXY08557.1;gbkey=CDS;gene=M;product=membrane glycoprotein;protein_id=UXY08557.1
+OP603961.1	Genbank	gene	27124	27309	.	+	.	ID=gene-ORF6;Name=ORF6;gbkey=Gene;gene=ORF6;gene_biotype=protein_coding
+OP603961.1	Genbank	CDS	27124	27309	.	+	0	ID=cds-UXY08558.1;Parent=gene-ORF6;Dbxref=NCBI_GP:UXY08558.1;Name=UXY08558.1;gbkey=CDS;gene=ORF6;product=ORF6 protein;protein_id=UXY08558.1
+OP603961.1	Genbank	gene	27316	27681	.	+	.	ID=gene-ORF7a;Name=ORF7a;gbkey=Gene;gene=ORF7a;gene_biotype=protein_coding
+OP603961.1	Genbank	CDS	27316	27681	.	+	0	ID=cds-UXY08559.1;Parent=gene-ORF7a;Dbxref=NCBI_GP:UXY08559.1;Name=UXY08559.1;gbkey=CDS;gene=ORF7a;product=ORF7a protein;protein_id=UXY08559.1
+OP603961.1	Genbank	gene	27678	27809	.	+	.	ID=gene-ORF7b;Name=ORF7b;gbkey=Gene;gene=ORF7b;gene_biotype=protein_coding
+OP603961.1	Genbank	CDS	27678	27809	.	+	0	ID=cds-UXY08560.1;Parent=gene-ORF7b;Dbxref=NCBI_GP:UXY08560.1;Name=UXY08560.1;gbkey=CDS;gene=ORF7b;product=ORF7b;protein_id=UXY08560.1
+OP603961.1	Genbank	gene	27816	28181	.	+	.	ID=gene-ORF8;Name=ORF8;gbkey=Gene;gene=ORF8;gene_biotype=protein_coding
+OP603961.1	Genbank	CDS	27816	28181	.	+	0	ID=cds-UXY08561.1;Parent=gene-ORF8;Dbxref=NCBI_GP:UXY08561.1;Name=UXY08561.1;gbkey=CDS;gene=ORF8;product=ORF8 protein;protein_id=UXY08561.1
+OP603961.1	Genbank	gene	28196	29446	.	+	.	ID=gene-N;Name=N;gbkey=Gene;gene=N;gene_biotype=protein_coding
+OP603961.1	Genbank	CDS	28196	29446	.	+	0	ID=cds-UXY08562.1;Parent=gene-N;Dbxref=NCBI_GP:UXY08562.1;Name=UXY08562.1;gbkey=CDS;gene=N;product=nucleocapsid phosphoprotein;protein_id=UXY08562.1
+OP603961.1	Genbank	gene	29471	29587	.	+	.	ID=gene-ORF10;Name=ORF10;gbkey=Gene;gene=ORF10;gene_biotype=protein_coding
+OP603961.1	Genbank	CDS	29471	29587	.	+	0	ID=cds-UXY08563.1;Parent=gene-ORF10;Dbxref=NCBI_GP:UXY08563.1;Name=UXY08563.1;gbkey=CDS;gene=ORF10;product=ORF10 protein;protein_id=UXY08563.1
+OP603961.1	Genbank	stem_loop	29522	29557	.	+	.	ID=id-ORF10;Note=Coronavirus 3' UTR pseudoknot stem-loop 1;gbkey=stem_loop;gene=ORF10
+OP603961.1	Genbank	stem_loop	29542	29570	.	+	.	ID=id-ORF10-2;Note=Coronavirus 3' UTR pseudoknot stem-loop 2;gbkey=stem_loop;gene=ORF10
+OP603961.1	Genbank	stem_loop	29641	29655	.	+	.	ID=id-OP603961.1:29641..29655;Note=Coronavirus 3' stem-loop II-like motif (s2m);gbkey=stem_loop
+
